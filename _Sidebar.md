@@ -5,20 +5,20 @@
 * [Demo][demo]
 
 # 📌 기획서
-* [Design][usermanual]
-* [PPT][presentation]
+* [Design][design]
+* [PPT][ppt]
 
 # 📜 규칙
-* [Commit Convention][usermanual]
-* [Github][usermanual]
+* [Commit Convention][commit]
+* [Github][gitHub]
 
 # ⚙ 기술 스택
-* [tech][tackStack]
+* [Tech Stack][tech]
 
-[home]: https://github.com/helloheeeelllooo/hellooo/wiki/Home
-[demo]: https://github.com/helloheeeelllooo/hellooo/wiki/hihi
-[Design]: https://github.com/helloheeeelllooo/hellooo/wiki/hihi
-[PPT]: https://github.com/helloheeeelllooo/hellooo/wiki/hihi
-[Commit Convention]: https://github.com/myproject/wiki/User-manual
-[GitHub]: https://github.com/myproject/wiki/User-manual
-[tech]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Home
+[demo]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Demo
+[Design]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Design
+[PPT]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/PPT
+[Commit Convention]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/commit
+[GitHub]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/gitHub
+[Tech Stack]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/tech
