@@ -9,6 +9,15 @@
 
 - 기획 : 21.01.25 - 21.01.29 (1주)
 - 프로젝트 : 21.02.01 - 21.02.26 (4주)
+<br>
+
+|일정|링크|
+|:--:|:--:|
+|기획 (21.01.25 - 21.01.31)| |
+|1주차 (21.02.01 - 21.02.07)|[🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/1)|
+|2주차 (21.02.08 - 21.02.14)|[🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/2)|
+|3주차 (21.02.15 - 21.02.21)|[🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/3)|
+|4주차 (21.02.22 - 21.02.28)|[🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/4)|
 
 <br>
 
