@@ -5,29 +5,29 @@
 
 <br>
 
-# 개발기간
+# 📅 개발기간
 
 - 기획 : 21.01.25 - 21.01.29 (1주)
 - 프로젝트 : 21.02.01 - 21.02.26 (4주)
 
 <br>
 
-## 🙋‍♀️Contributors
+# 🙋‍♀️ Contributors
 
-<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/76701139?v=4">
+<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/67866773?v=4">
 
-[SeYoung-Jeong](https://github.com/FE-sophie) <br> hihi
+[Dongchan-Kim](https://github.com/dongchan-K) <br> SweetyPie Front-End
 
-<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/52344355?v=4">
+<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/61978339?v=4">
 
-[Nara-Baek](https://github.com/nr-baek) <br> - Language: JavaScript
+[Jaemin-Kim](https://github.com/Kim-Jaemin420) <br> SweetyPie Front-End
 
 <img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/69497936?v=4">
 
-[Hanseul-Lee](https://github.com/hanseul-lee) <br> - Language: JavaScript
+[Hanseul-Lee](https://github.com/hanseul-lee) <br> SweetyPie Front-End
 
-<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/33951916?v=4">
+<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/75972718?v=4">
 
-[Jaeyeon-Cho](https://github.com/cjy0019) <br> - Language: Python
+[Youngseo-Im](https://github.com/youngseo-im) <br> SweetyPie Front-End
 
 </br>
