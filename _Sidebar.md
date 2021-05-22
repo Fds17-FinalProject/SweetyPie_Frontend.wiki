@@ -6,7 +6,7 @@
 * [Functional Specificaion][기능 소개]
 
 # 📌 기획서
-* [Design][design]
+* [기획 & Design][design]
 * [PPT][ppt]
 
 # 📜 규칙
@@ -20,7 +20,7 @@
 [home]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Home
 [demo]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Demo
 [기능 소개]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Functional-Specificaion
-[design]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Design
+[design]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/기획-&-Design
 [ppt]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/PPT
 [commit convention]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Commit-Convention
 [gitHub rules]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/GitHub-Rules
