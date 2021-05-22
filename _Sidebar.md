@@ -3,7 +3,7 @@
 
 # 🚀 서비스
 * [Demo][demo]
-* [Functional Specificaion][Functional-Specificaion]
+* [Functional Specification][Functional-Specification]
 
 # 📌 기획서
 * [기획][기획]
@@ -20,7 +20,8 @@
 
 [home]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Home
 [demo]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Demo
-[Functional-Specificaion]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Functional-Specificaion
+[Functional-Specification]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Functional-Specification
+[기획]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/기획
 [design]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Design
 [ppt]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/PPT
 [commit convention]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Commit-Convention
