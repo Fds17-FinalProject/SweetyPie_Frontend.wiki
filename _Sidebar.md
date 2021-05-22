@@ -17,8 +17,8 @@
 
 [home]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Home
 [demo]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Demo
-[Design]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Design
-[PPT]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/PPT
-[Commit Convention]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/commit
-[GitHub]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/gitHub
-[Tech Stack]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/tech
+[design]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Design
+[ppt]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/PPT
+[commit]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Commit_Convention
+[GitHub]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/GitHub
+[tech]: https://github.com/hanseul-lee/SweetyPie_Frontend/wiki/Tech
