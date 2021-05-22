@@ -1,6 +1,5 @@
 # 기획
 - [페이지별 상세 레이아웃](https://www.notion.so/Wireframe-1285896861c4449d8c18a28c6d971122)
-
 - [세부 기능 정리](https://www.notion.so/5bb81498bb6d4095b5be28cacee9eb81)
 
 # Wirefame
