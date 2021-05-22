@@ -1,4 +1,4 @@
-# 🍰SweetyPie
+# 🍰 SweetyPie
 * [Home][home]
 
 # 🚀 서비스
