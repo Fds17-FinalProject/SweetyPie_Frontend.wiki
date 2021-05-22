@@ -13,7 +13,6 @@
 # 📜 규칙
 * [Commit Convention][commit convention]
 * [Directory Structure][directory structure]
-* [Github Rules][gitHub rules]
 
 # ⚙ 기술 스택
 * [Tech Stack][tech stack]
