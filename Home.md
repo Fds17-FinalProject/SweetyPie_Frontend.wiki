@@ -2,9 +2,16 @@
 
 > 2021.01.25부터 2021.02.26까지 5주간 진행한 airbnb 클론 코딩 프로젝트입니다. <br>
 
-- [💝 프로젝트 사이트 둘러보기](sweetypie.netlify.app/)
+<br>
+
+![image](https://github.com/helloheeeelllooo/hellooo/blob/main/SweetyPie-Preview.gif?raw=true)
 
 <br>
+
+
+- [💝 프로젝트 사이트 둘러보기](sweetypie.netlify.app/)
+<br>
+
 
 # 📅 개발기간
 
