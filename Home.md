@@ -3,22 +3,21 @@
 > 2021.01.25부터 2021.02.26까지 5주간 진행한 airbnb 클론 코딩 프로젝트입니다. <br>
 
 - [💝 프로젝트 사이트 둘러보기](sweetypie.netlify.app/)
-<br>
-
+  <br>
 
 # 📅 개발기간
 
 - 기획 : 21.01.25 - 21.01.29 (1주)
 - 프로젝트 : 21.02.01 - 21.02.26 (4주)
-<br>
+  <br>
 
-|일정|링크|
-|:--:|:--:|
-|기획 (21.01.25 - 21.01.31)| |
-|1주차 (21.02.01 - 21.02.07)|[🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/1)|
-|2주차 (21.02.08 - 21.02.14)|[🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/2)|
-|3주차 (21.02.15 - 21.02.21)|[🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/3)|
-|4주차 (21.02.22 - 21.02.28)|[🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/4)|
+|            일정             |                                    링크                                    |
+| :-------------------------: | :------------------------------------------------------------------------: |
+| 기획 (21.01.25 - 21.01.31)  |                                                                            |
+| 1주차 (21.02.01 - 21.02.07) | [🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/1) |
+| 2주차 (21.02.08 - 21.02.14) | [🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/2) |
+| 3주차 (21.02.15 - 21.02.21) | [🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/3) |
+| 4주차 (21.02.22 - 21.02.28) | [🏃‍♂️](https://github.com/Fds17-FinalProject/SweetyPie_Frontend/milestone/4) |
 
 <br>
 
