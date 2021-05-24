@@ -2,8 +2,8 @@
 * [Home][home]
 
 # 🚀 서비스
-* [Demo][demo]
 * [Functional Specification][Functional-Specification]
+* [Demo][demo]
 
 # 📌 기획서
 * [기획][기획]
