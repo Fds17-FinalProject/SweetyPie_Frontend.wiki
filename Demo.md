@@ -1,14 +1,2 @@
-### 1. 메인 페이지
-
-### 2. 검색 페이지
-
-### 3. 숙소 상세정보 페이지
-
-### 4. 결제 페이지, 예약 수정 및 취소 페이지
-
-### 5. 예약내역 페이지
-
-### 6. 저장목록 페이지
-
-### 7. 계정 페이지
-
+- Demo video
+![image](https://github.com/hanseul-lee/SweetyPie_Frontend/blob/main/public/img/SweetyPie-Preview.gif?raw=true)
