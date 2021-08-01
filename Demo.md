@@ -1,4 +1,4 @@
-[💝 **Click here to see our demo video at YOUTUBE.**](https://youtu.be/WOOO-st4Rnc)
+[💝 **YOUTUBE에서 보기** (Click here to see our demo video at YOUTUBE.)](https://youtu.be/WOOO-st4Rnc)
 　　
 <br />
 <br />
